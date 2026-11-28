@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Modify default theme（FROM uci-theme-bootstrap CHANGE TO luci-theme-material）
-# sed -i 's/luci-theme-bootstrap/luci-theme-vantage/g' ./feeds/luci/collections/luci/Makefile
+sed -i 's/luci-theme-bootstrap/luci-theme-vantage/g' ./feeds/luci/collections/luci/Makefile
 
 # Modify default IP（FROM 192.168.1.1 CHANGE TO 10.10.10.1）
 #sed -i 's/192.168.1.1/10.10.10.100/g' package/base-files/files/bin/config_generate
