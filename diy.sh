@@ -28,9 +28,10 @@ fi
 git clone https://github.com/ophub/luci-app-amlogic.git clone/amlogic
 git clone https://github.com/Zerogiven-OpenWRT-Packages/luci-app-podman --single-branch --depth=1 feeds/luci/applications/luci-app-podman
 git clone https://github.com/vernesong/OpenClash.git package/luci-app-openclash
-git clone https://github.com/kenzok8/openwrt-honk.git package/luci-app-honk
+#git clone https://github.com/kenzok8/openwrt-honk.git package/luci-app-honk
+git clone https://github.com/QiuSimons/luci-app-daeuniverse clone/daeuniverse
 git clone https://github.com/anothaDev/luci-theme-vantage.git clone/vantage
-cp -rf clone/amlogic/luci-app-amlogic clone/vantage/luci-app-vantage clone/vantage/luci-theme-vantage feeds/luci/applications/
+cp -rf clone/amlogic/luci-app-amlogic clone/daeuniverse/luci-app-daeuniverse clone/vantage/luci-app-vantage clone/vantage/luci-theme-vantage feeds/luci/applications/
 rm -rf clone
 
 #git clone https://github.com/jerrykuku/luci-app-argon-config.git --depth=1 clone/luci-app-argon-config
